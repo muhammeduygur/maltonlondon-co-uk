@@ -1,0 +1,13 @@
+#footer .custom-social-icons-style-1 li:hover.social-icons-linkedin a {
+    background: none !important;
+}
+.team-paragraph {
+    text-overflow: ellipsis;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    line-clamp: 4;
+    -webkit-box-orient: vertical;
+    min-height: 95px;
+}
